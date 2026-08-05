@@ -11,6 +11,7 @@ namespace AppSistemaEmergencia
     {
         static void Main(string[] args)
         {
+            //Se podria mejorar la forma en la que se obtienen los IDs en cada punto en el que se requiere?
             SistemaGestion sistema = new SistemaGestion();
             bool ejecutando = true;
 
